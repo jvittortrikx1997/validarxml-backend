@@ -1,0 +1,12 @@
+server:
+  port: 8080
+spring:
+  servlet:
+    multipart:
+      max-file-size: 32MB
+      max-request-size: 64MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

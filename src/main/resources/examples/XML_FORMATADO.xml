@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NFSe
+    xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00">
+    <infNFSe Id="NFS42042021200488958000173000000000251425090766655276">
+        <xLocEmi>Chapeco</xLocEmi>
+        <xLocPrestacao>Chapeco</xLocPrestacao>
+        <nNFSe>2514</nNFSe>
+        <cLocIncid>4204202</cLocIncid>
+        <xLocIncid>Chapeco</xLocIncid>
+        <xTribNac>Lubrificacao, limpeza, lustracao, revisao, carga e recarga, conserto, restauracao, blindagem, manutencao e conservacao de maquinas, veiculos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto exceto pecas e partes empregadas, que ficam sujeitas ao ICMS</xTribNac>
+        <xTribMun>Lubrificacao, limpeza, lustracao, revisao, carga e recarga, conserto, restauracao, blindagem, manutencao e conservacao de maquinas, veiculos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto exceto pecas e partes empregadas, que ficam sujeitas ao ICMS</xTribMun>
+        <verAplic>1.00</verAplic>
+        <ambGer>1</ambGer>
+        <tpEmis>1</tpEmis>
+        <cStat>100</cStat>
+        <dhProc>2025-09-09T16:39:52-03:00</dhProc>
+        <nDFSe>42608456</nDFSe>
+        <emit>
+            <CNPJ>00488958000173</CNPJ>
+            <IM>18092</IM>
+            <xNome>MODECAR AUTO MECANICA LTDA - ME</xNome>
+            <xFant>MODECAR AUTO MECANICA LTDA - ME</xFant>
+            <enderNac>
+                <xLgr>R</xLgr>
+                <nro>113 D</nro>
+                <xCpl>TESTE</xCpl>
+                <xBairro>LIDER</xBairro>
+                <cMun>4204202</cMun>
+                <UF>SC</UF>
+                <CEP>89805215</CEP>
+            </enderNac>
+            <fone>4933238246</fone>
+            <email>antonioprofissionalcontabilidade.com.br</email>
+        </emit>
+        <valores>
+            <vBC>3594.69</vBC>
+            <pAliqAplic>2.00</pAliqAplic>
+            <vISSQN>71.89</vISSQN>
+            <vLiq>3594.69</vLiq>
+        </valores>
+        <DPS versao="1.00">
+            <infDPS Id="DPS420420220048895800017300001000000000002514">
+                <tpAmb>2</tpAmb>
+                <dhEmi>2025-09-09T16:39:52-03:00</dhEmi>
+                <verAplic>1.0</verAplic>
+                <serie>00001</serie>
+                <nDPS>2514</nDPS>
+                <dCompet>2025-09-09</dCompet>
+                <tpEmit>1</tpEmit>
+                <cLocEmi>4204202</cLocEmi>
+                <prest>
+                    <CNPJ>00488958000173</CNPJ>
+                    <IM>18092</IM>
+                    <regTrib>
+                        <opSimpNac>3</opSimpNac>
+                        <regApTribSN>1</regApTribSN>
+                        <regEspTrib>0</regEspTrib>
+                    </regTrib>
+                </prest>
+                <toma>
+                    <CPF>27600200023</CPF>
+                    <xNome>Robson Tibolla</xNome>
+                    <end>
+                        <endNac>
+                            <cMun>4316808</cMun>
+                            <CEP>96810182</CEP>
+                        </endNac>
+                        <xLgr>R</xLgr>
+                        <nro>2313</nro>
+                        <xCpl>N/T</xCpl>
+                        <xBairro>Centro</xBairro>
+                    </end>
+                </toma>
+                <serv>
+                    <locPrest>
+                        <cLocPrestacao>4204202</cLocPrestacao>
+                    </locPrest>
+                    <cServ>
+                        <cTribNac>140101</cTribNac>
+                        <xDescServ>Lubrificacao, limpeza, lustracao, revisao, carga e recarga, conserto, restauracao, blindagem, manutencao e conservacao de maquinas, veiculos, aparelhos, equipamentos, motores, elevadores ou de qualquer objeto exceto pecas e partes empregadas, que ficam sujeitas ao ICMS</xDescServ>
+                        <cIntContrib>18092</cIntContrib>
+                    </cServ>
+                </serv>
+                <valores>
+                    <vServPrest>
+                        <vServ>3594.69</vServ>
+                    </vServPrest>
+                    <trib>
+                        <tribMun>
+                            <tribISSQN>1</tribISSQN>
+                            <tpRetISSQN>1</tpRetISSQN>
+                            <pAliq>2.00</pAliq>
+                        </tribMun>
+                        <tribFed>
+                            <vRetIRRF>53.94</vRetIRRF>
+                        </tribFed>
+                        <totTrib>
+                            <vTotTrib>
+                                <vTotTribFed>0.00</vTotTribFed>
+                                <vTotTribEst>0.00</vTotTribEst>
+                                <vTotTribMun>0.00</vTotTribMun>
+                            </vTotTrib>
+                        </totTrib>
+                    </trib>
+                </valores>
+            </infDPS>
+        </DPS>
+    </infNFSe>
+    <Signature
+        xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <SignedInfo>
+            <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+            <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+            <Reference URI="#NFS42042021200488958000173000000000251425090766655276">
+                <Transforms>
+                    <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+                    <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+                </Transforms>
+                <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+                <DigestValue>hTLiMQVUdhcr6MtM1SHEZML9mls=</DigestValue>
+            </Reference>
+        </SignedInfo>
+        <SignatureValue>XnlKj2BMga5Bvi/14JijrPq9WKNqAhSdBAOL9VJVPGxFvfdG9UgBXhiRB9hABdAh
+FaODxJrCTYh2DaUTa/wnkIx9KTlvbNLhngW/rJ6UHiywkVud4Egj16EmhLLvu9WH
+Mf1SA9abbNQ2gw2GuJgaPU/lbzcuwztoUHl94Fb59vnCVKs+ctN7MTaqvtvpAwAx
+K9Yneluk6JLVftGooFwY6W1kOA5A2wX2EYvmiEw3rSGSDNKJDocXx9yOLdbfytZM
+W6rXfeyPI5ogzxFZdnQwAruqUqawnh4VXkxl3KHWHaXbxR6l5GhHERfJucLo/x0q
+MYH5MQxoCmTW7PnTcnblJA==</SignatureValue>
+        <KeyInfo>
+            <X509Data>
+                <X509Certificate>MIIH0jCCBbqgAwIBAgILALFHk0Z5OE7WF90wDQYJKoZIhvcNAQELBQAwWzELMAkG
+A1UEBhMCQlIxFjAUBgNVBAsMDUFDIFN5bmd1bGFySUQxEzARBgNVBAoMCklDUC1C
+cmFzaWwxHzAdBgNVBAMMFkFDIFN5bmd1bGFySUQgTXVsdGlwbGEwHhcNMjUwMTIx
+MTc1ODQ1WhcNMjYwMTIxMTc1ODQ1WjCByTELMAkGA1UEBhMCQlIxEzARBgNVBAoM
+CklDUC1CcmFzaWwxIjAgBgNVBAsMGUNlcnRpZmljYWRvIERpZ2l0YWwgUEogQTEx
+GTAXBgNVBAsMEFZpZGVvY29uZmVyZW5jaWExFzAVBgNVBAsMDjQzODQwNTgzMDAw
+MTcxMR8wHQYDVQQLDBZBQyBTeW5ndWxhcklEIE11bHRpcGxhMSwwKgYDVQQDDCNN
+VU5JQ0lQSU8gREUgQ0hBUEVDTzo4MzAyMTgwODAwMDE4MjCCASIwDQYJKoZIhvcN
+AQEBBQADggEPADCCAQoCggEBAL+NF5rMuSwHLdvq5gg9EEHvpeesb908XmU4iWWN
+1ZEqRZErBKkmpPqY+eSjl07X7d2b9iUBPnig5LhMbgfA8VNG3y1IoMZTg+Xwvm9d
+k1STt5aEDHKGoE1gM7RqkhTR7pgcTNTpqZ4GOY4Sc4ebFSyDb8Gpn2kZ2PeNaS/Y
+KZguyalyIZi6joZSgzMv3dx6Gaihwsc8ZwgBZ6NTnoRkaH+TeOJJZ1cSJn4WWQhH
+6c7NoDSb8WKrvVzunqGIefP3VVVIyghbbwYoZr1FT49muohDg4EP7dEHw/QQFi7d
+ulnRBcfus1toowrPtZwPhnAgBgvYwl+Z1L6LqycpjKRXxg8CAwEAAaOCAyYwggMi
+MA4GA1UdDwEB/wQEAwIF4DAdBgNVHSUEFjAUBggrBgEFBQcDBAYIKwYBBQUHAwIw
+CQYDVR0TBAIwADAfBgNVHSMEGDAWgBST4f9+HeX15E3hOWKLIWmV5q9yFjAdBgNV
+HQ4EFgQUXehyuXXcHNgax5uSotBZ3W61iUMwfwYIKwYBBQUHAQEEczBxMG8GCCsG
+AQUFBzAChmNodHRwOi8vc3luZ3VsYXJpZC5jb20uYnIvcmVwb3NpdG9yaW8vYWMt
+c3luZ3VsYXJpZC1tdWx0aXBsYS9jZXJ0aWZpY2Fkb3MvYWMtc3luZ3VsYXJpZC1t
+dWx0aXBsYS5wN2IwgYIGA1UdIAR7MHkwdwYHYEwBAgGBBTBsMGoGCCsGAQUFBwIB
+Fl5odHRwOi8vc3luZ3VsYXJpZC5jb20uYnIvcmVwb3NpdG9yaW8vYWMtc3luZ3Vs
+YXJpZC1tdWx0aXBsYS9kcGMvZHBjLWFjLXN5bmd1bGFySUQtbXVsdGlwbGEucGRm
+MIG6BgNVHREEgbIwga+gGQYFYEwBAwKgEAQOSk9BTyBST0RSSUdVRVOgGQYFYEwB
+AwOgEAQOODMwMjE4MDgwMDAxODKgQgYFYEwBAwSgOQQ3MjMwMzE5NjcyMzI3ODk1
+MTM4NzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMKAXBgVgTAED
+B6AOBAwwMDAwMDAwMDAwMDCBGnByZWZlaXRvQGNoYXBlY28uc2MuZ292LmJyMIHi
+BgNVHR8Egdowgdcwb6BtoGuGaWh0dHA6Ly9pY3AtYnJhc2lsLnN5bmd1bGFyaWQu
+Y29tLmJyL3JlcG9zaXRvcmlvL2FjLXN5bmd1bGFyaWQtbXVsdGlwbGEvbGNyL2xj
+ci1hYy1zeW5ndWxhcmlkLW11bHRpcGxhLmNybDBkoGKgYIZeaHR0cDovL3N5bmd1
+bGFyaWQuY29tLmJyL3JlcG9zaXRvcmlvL2FjLXN5bmd1bGFyaWQtbXVsdGlwbGEv
+bGNyL2xjci1hYy1zeW5ndWxhcmlkLW11bHRpcGxhLmNybDANBgkqhkiG9w0BAQsF
+AAOCAgEAIhb3+KsTslSg/MFg6HlTQVj6aOPp1mduULzPunQipenSqlgP+1Rs0NFG
+2V2xIp68pBsZeE/xUx9VGcR60gbln0Tv+L4XvDkAsKc1JqWfLvF3dPEiYhTjavLx
+H0MpmdUs4n+zdIG5Llh1rdS4XQ49P0zN+/qazKVv9igkghbNE3xSTTBLCYmJCXzH
+T8mpQxTZl/CMkzX2K9Z6QHp1Vsy7R3HTvwGEvVdTCdAqCGXMl05xrkFxj62iSyNZ
+rRbVdtUP4Wu8kBm1HJGM+/rl8aSxCgoahLpN1PfqJXUCRFKtaqiLXLzI4QpRsGji
+nodvAuDxb2PNk+dKuNBzAzNfNhb5Rok3bXeggdq675FY9DCz79baIlnSYFBxDJGX
+UM9156yQ5P6fU9B9tm4m9rRAvFCC4s5b1FrPZWVcRdwWTvn9f6Sl4SqWnJAXYiYm
+g17h5PCTMCMjVaPdGxEDjOT7ixGh1bTLbih189m9ND82UqOe6kFavbH+/wDd4Vb5
+RBszSEfcu+HNF5FlAPayB2OQvYkZfIiR8NSu57YrUyKm0U2KzmMIttkNkCv/juGx
+kb/AUax14TPW7a5gvtwEBkXEFjlYz7UwzSBV8yuwZyfNJ9UR7HTwi4GAZF3d7YcT
+PtJ0UgFIFGQ6OKXQqao5VRYp4vUW+NqQ7YnstT9whikOYN9a+Kk=
+</X509Certificate>
+            </X509Data>
+        </KeyInfo>
+    </Signature>
+</NFSe>
