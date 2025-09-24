@@ -11,7 +11,6 @@ public class CorsConfig {
     @Bean
     public CorsFilter corsFilter() {
         CorsConfiguration cfg = new CorsConfiguration();
-        // DEV: liberar tudo; PROD: troque para https://www.seudominio.com.br
         cfg.addAllowedOriginPattern("*");
         cfg.addAllowedHeader("*");
         cfg.addAllowedMethod("*");

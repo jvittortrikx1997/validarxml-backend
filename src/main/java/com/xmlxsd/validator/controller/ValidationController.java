@@ -19,8 +19,6 @@ public class ValidationController {
     public ValidationController(XmlValidationService service) {
         this.service = service;
     }
-
-    /** Forma 1 (recomendada): enviar XML + lista de XSDs (multipart) */
     @PostMapping(
             value = "/validate",
             consumes = MediaType.MULTIPART_FORM_DATA_VALUE,
@@ -48,7 +46,6 @@ public class ValidationController {
         return ResponseEntity.ok(body);
     }
 
-    /** Conveniência: valida um XML bruto (text/xml) usando o XSD padrão do classpath. */
     @PostMapping(
             value = "/validate-default",
             consumes = { MediaType.TEXT_XML_VALUE, MediaType.APPLICATION_XML_VALUE },

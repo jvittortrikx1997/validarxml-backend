@@ -25,7 +25,6 @@ public class XmlValidationService {
         public String rawReport;
     }
 
-    /** Valida um XML contra uma lista de XSDs (bytes). */
     public ValidationResult validate(byte[] xmlBytes, List<byte[]> xsds) {
         ValidationResult vr = new ValidationResult();
         final List<String> msgs = new ArrayList<>();
@@ -57,7 +56,6 @@ public class XmlValidationService {
         }
     }
 
-    /** Fallback: se xsds == null/empty, usa o XSD padrão no classpath (NFSe_v1.00.xsd). */
     public ValidationResult validateWithDefaultXsd(byte[] xmlBytes) {
         try {
             byte[] xsd = readClasspathBytes("xsd/NFSe_v1.00.xsd");
@@ -81,13 +79,11 @@ public class XmlValidationService {
     private Schema buildSchema(List<byte[]> xsds) throws SAXException {
         SchemaFactory factory = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
 
-        // Bloqueia acessos externos diretos (segurança)
         try {
             factory.setProperty(XMLConstants.ACCESS_EXTERNAL_DTD, "");
             factory.setProperty(XMLConstants.ACCESS_EXTERNAL_SCHEMA, "");
         } catch (Exception ignored) {}
 
-        // Resolver que busca imports/includes do classpath em "xsd/"
         factory.setResourceResolver(new ClasspathXsdResolver("xsd/"));
 
         Source[] arr = xsds.stream()
@@ -120,7 +116,6 @@ public class XmlValidationService {
                 e.getMessage());
     }
 
-    /** LSResourceResolver que resolve href/systemId a partir de /xsd no classpath */
     static class ClasspathXsdResolver implements LSResourceResolver {
         private final String base;
 
@@ -131,13 +126,12 @@ public class XmlValidationService {
 
         @Override
         public LSInput resolveResource(String type, String namespaceURI, String publicId, String systemId, String baseURI) {
-            // Escolhe o nome do arquivo vindo do href/systemId (pega só o "basename")
             String name = systemId;
             if (name == null || name.isBlank()) return null;
             int slash = Math.max(name.lastIndexOf('/'), name.lastIndexOf('\\'));
             if (slash >= 0) name = name.substring(slash + 1);
 
-            String path = base + name; // ex.: xsd/tiposComplexos_v1.00.xsd
+            String path = base + name;
             try {
                 ClassPathResource cpr = new ClassPathResource(path);
                 if (!cpr.exists()) return null;
@@ -148,7 +142,6 @@ public class XmlValidationService {
         }
     }
 
-    /** Implementação simples de LSInput baseada em InputStream */
     static class ClasspathLSInput implements LSInput {
         private final String publicId;
         private final String systemId;
